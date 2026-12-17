@@ -1,0 +1,6 @@
+data/
+__pycache__/
+*.json
+charts/*.png
+charts/*.html
+cleaning_log.md

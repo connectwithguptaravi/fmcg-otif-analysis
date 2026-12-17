@@ -1,0 +1,7 @@
+pandas
+numpy
+scipy
+statsmodels
+scikit-learn
+plotly==5.24.1
+kaleido==0.2.1
